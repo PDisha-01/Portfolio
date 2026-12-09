@@ -1,0 +1,896 @@
+/* =========================================================
+   HAZARDHAWK AI — AGENTIC CONSTRUCTION SAFETY CASE STUDY
+   Scoped under .hazardhawk-project to prevent style bleed
+   ========================================================= */
+
+.hazardhawk-project {
+  --hh-bg: #09080f;
+  --hh-card: #13111c;
+  --hh-card-2: #1a1726;
+  --hh-border: rgba(255, 255, 255, 0.09);
+  --hh-text: #faf8ff;
+  --hh-muted: #b1acc2;
+  --hh-accent: #f59e0b;
+  --hh-accent-strong: #d97706;
+  --hh-accent-2: #a78bfa;
+  --hh-glow: rgba(245, 158, 11, 0.16);
+
+  min-height: 100vh;
+  padding: 35px 7vw 100px;
+  background:
+    radial-gradient(
+      circle at 85% 10%,
+      rgba(245, 158, 11, 0.13),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 10% 45%,
+      rgba(167, 139, 250, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 50% 90%,
+      rgba(217, 119, 6, 0.08),
+      transparent 35%
+    ),
+    var(--hh-bg);
+
+  color: var(--hh-text);
+  font-family: inherit;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.hazardhawk-project .back-project {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--hh-muted);
+  text-decoration: none;
+
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  padding: 10px 18px;
+  border: 1px solid var(--hh-border);
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+
+  transition: 0.3s ease;
+}
+
+.hazardhawk-project .back-project:hover {
+  color: white;
+  border-color: rgba(245, 158, 11, 0.45);
+  background: rgba(245, 158, 11, 0.1);
+  transform: translateX(-4px);
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hazardhawk-project-hero {
+  max-width: 1080px;
+  margin: 95px auto 0;
+  text-align: center;
+}
+
+.hazardhawk-project .project-label {
+  display: inline-block;
+
+  padding: 8px 18px;
+
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  border-radius: 999px;
+
+  background: rgba(245, 158, 11, 0.08);
+
+  color: var(--hh-accent);
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hazardhawk-project-hero h1 {
+  margin: 24px 0 18px;
+
+  font-size: clamp(2.8rem, 6.5vw, 5.8rem);
+  line-height: 1;
+
+  letter-spacing: -0.04em;
+  font-weight: 800;
+
+  background: linear-gradient(
+    120deg,
+    #ffffff 20%,
+    #fcd34d 52%,
+    #c4b5fd 85%,
+    #ffffff 100%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hazardhawk-project-hero > p {
+  max-width: 760px;
+  margin: 0 auto;
+
+  color: var(--hh-muted);
+
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+/* =========================================================
+   CLIENT METADATA
+   ========================================================= */
+
+.hazardhawk-project .project-client {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-top: 32px;
+  padding: 12px 22px;
+
+  border: 1px solid var(--hh-border);
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+}
+
+.hazardhawk-project .project-client span {
+  color: #8c869e;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.hazardhawk-project .project-client strong {
+  color: #f3effa;
+  font-size: 0.88rem;
+}
+
+/* =========================================================
+   ACTION BUTTONS
+   ========================================================= */
+
+.hazardhawk-project .project-actions {
+  max-width: 1100px;
+  margin: 42px auto 0;
+
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hazardhawk-project .primary-source-btn,
+.hazardhawk-project .github-project-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+
+  padding: 14px 28px;
+
+  border-radius: 12px;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+
+  transition: 0.3s ease;
+}
+
+.hazardhawk-project .primary-source-btn {
+  color: #120d05;
+
+  background: linear-gradient(
+    135deg,
+    #fbbf24,
+    #f59e0b 52%,
+    #a78bfa 100%
+  );
+
+  box-shadow: 0 12px 35px rgba(245, 158, 11, 0.25);
+}
+
+.hazardhawk-project .primary-source-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 45px rgba(245, 158, 11, 0.38);
+  filter: brightness(1.06);
+}
+
+.hazardhawk-project .github-project-btn {
+  color: #f3effa;
+
+  border: 1px solid var(--hh-border);
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.hazardhawk-project .github-project-btn:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(245, 158, 11, 0.35);
+
+  background: rgba(245, 158, 11, 0.08);
+  color: white;
+}
+
+/* =========================================================
+   CONTENT GRID (CHALLENGES & SOLUTIONS)
+   ========================================================= */
+
+.hazardhawk-project-content {
+  max-width: 1100px;
+  margin: 100px auto 0;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+.hazardhawk-project .project-detail-card {
+  position: relative;
+  padding: 40px;
+
+  border: 1px solid var(--hh-border);
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.045),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  overflow: hidden;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease;
+}
+
+.hazardhawk-project .project-detail-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  top: -90px;
+  right: -90px;
+
+  background: rgba(245, 158, 11, 0.08);
+
+  border-radius: 50%;
+  filter: blur(25px);
+}
+
+.hazardhawk-project .project-detail-card:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(245, 158, 11, 0.3);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(245, 158, 11, 0.07),
+      rgba(255, 255, 255, 0.02)
+    );
+}
+
+.hazardhawk-project .project-detail-card > span {
+  display: block;
+
+  margin-bottom: 20px;
+
+  color: var(--hh-accent);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.hazardhawk-project .project-detail-card h2 {
+  margin: 0 0 16px;
+
+  font-size: 1.6rem;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+
+.hazardhawk-project .project-detail-card p {
+  margin: 0;
+
+  color: var(--hh-muted);
+
+  line-height: 1.8;
+  font-size: 0.96rem;
+}
+
+/* =========================================================
+   INTERFACE GALLERY
+   ========================================================= */
+
+.hazardhawk-project .interface-section {
+  max-width: 1200px;
+  margin: 125px auto 0;
+  text-align: center;
+}
+
+.hazardhawk-project .interface-section > span {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: var(--hh-accent);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.hazardhawk-project .interface-section h2 {
+  margin: 0;
+
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+
+  letter-spacing: -0.04em;
+  color: #ffffff;
+}
+
+.hazardhawk-project .interface-section > p {
+  max-width: 680px;
+
+  margin: 18px auto 55px;
+
+  color: var(--hh-muted);
+
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.hazardhawk-project .interface-gallery {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+  text-align: left;
+}
+
+/* Main Showcase Card */
+.hazardhawk-project .interface-main {
+  position: relative;
+  min-height: 620px;
+  padding: 14px;
+  border: 1px solid var(--hh-border);
+  border-radius: 26px;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.06),
+      rgba(255, 255, 255, 0.015)
+    );
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hazardhawk-project .interface-main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow: inset 0 0 90px rgba(245, 158, 11, 0.08);
+}
+
+.hazardhawk-project .interface-main img {
+  width: 100%;
+  height: 520px;
+  display: block;
+  object-fit: cover;
+  border-radius: 18px;
+  transition: transform 0.6s ease;
+}
+
+.hazardhawk-project .interface-main:hover img {
+  transform: scale(1.02);
+}
+
+.hazardhawk-project .interface-caption {
+  padding: 16px 12px 6px;
+}
+
+.hazardhawk-project .interface-caption h3 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  color: #ffffff;
+}
+
+.hazardhawk-project .interface-caption p {
+  margin: 0;
+  color: var(--hh-muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+/* Small Showcase Grid */
+.hazardhawk-project .interface-small {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hazardhawk-project .interface-thumb-card {
+  border: 1px solid var(--hh-border);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 12px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  transition: transform 0.35s ease, border-color 0.35s ease, background 0.35s ease;
+}
+
+.hazardhawk-project .interface-thumb-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(245, 158, 11, 0.3);
+  background: rgba(245, 158, 11, 0.06);
+}
+
+.hazardhawk-project .interface-thumb-card img {
+  width: 130px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 14px;
+  flex-shrink: 0;
+  background: #ffffff;
+}
+
+.hazardhawk-project .interface-thumb-text h4 {
+  margin: 0 0 4px;
+  font-size: 0.98rem;
+  color: #ffffff;
+}
+
+.hazardhawk-project .interface-thumb-text span {
+  display: inline-block;
+  color: var(--hh-accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.hazardhawk-project .interface-thumb-text p {
+  margin: 0;
+  color: var(--hh-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+/* =========================================================
+   CORE PILLARS (ARCHITECTURE MODULES)
+   ========================================================= */
+
+.hazardhawk-project .pillars-section {
+  max-width: 1100px;
+  margin: 130px auto 0;
+}
+
+.hazardhawk-project .pillars-heading > span {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--hh-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.hazardhawk-project .pillars-heading h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  letter-spacing: -0.04em;
+  color: #ffffff;
+}
+
+.hazardhawk-project .pillars-heading p {
+  max-width: 650px;
+  margin: 15px 0 45px;
+  color: var(--hh-muted);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.hazardhawk-project .pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.hazardhawk-project .pillar-card {
+  position: relative;
+  min-height: 240px;
+  padding: 34px;
+  border: 1px solid var(--hh-border);
+  border-radius: 22px;
+  background: var(--hh-card);
+  overflow: hidden;
+  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease;
+}
+
+.hazardhawk-project .pillar-card::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  right: -70px;
+  bottom: -70px;
+  border-radius: 50%;
+  background: rgba(245, 158, 11, 0.08);
+  filter: blur(20px);
+}
+
+.hazardhawk-project .pillar-card:hover {
+  border-color: rgba(245, 158, 11, 0.3);
+  background: var(--hh-card-2);
+  transform: translateY(-6px);
+}
+
+.hazardhawk-project .pillar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.hazardhawk-project .pillar-number {
+  color: #7c768e;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.hazardhawk-project .pillar-badge {
+  padding: 4px 10px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: 50px;
+  color: var(--hh-accent);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.hazardhawk-project .pillar-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+  color: #ffffff;
+}
+
+.hazardhawk-project .pillar-card p {
+  margin: 0 0 16px;
+  color: var(--hh-muted);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.hazardhawk-project .pillar-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hazardhawk-project .pillar-highlights span {
+  padding: 5px 11px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  font-size: 0.74rem;
+  color: #e4dff0;
+}
+
+/* =========================================================
+   TECH STACK
+   ========================================================= */
+
+.hazardhawk-project > .tech-detail-card {
+  max-width: 1100px;
+  margin: 120px auto 0;
+}
+
+.hazardhawk-project .tech-stack-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.hazardhawk-project .tech-stack-list span {
+  padding: 10px 16px;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.06);
+  color: #fef3c7;
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.hazardhawk-project .tech-stack-list span:hover {
+  transform: translateY(-2px);
+  border-color: rgba(245, 158, 11, 0.45);
+  background: rgba(245, 158, 11, 0.14);
+}
+
+/* =========================================================
+   ACHIEVEMENTS SECTION
+   ========================================================= */
+
+.hazardhawk-project .achievements-section {
+  max-width: 1100px;
+  margin: 130px auto 0;
+}
+
+.hazardhawk-project .achievement-heading > span {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--hh-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.hazardhawk-project .achievement-heading h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  letter-spacing: -0.04em;
+  color: #ffffff;
+}
+
+.hazardhawk-project .achievement-heading p {
+  max-width: 620px;
+  margin: 15px 0 45px;
+  color: var(--hh-muted);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.hazardhawk-project .achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.hazardhawk-project .achievement-card {
+  position: relative;
+  min-height: 220px;
+  padding: 32px;
+  border: 1px solid var(--hh-border);
+  border-radius: 22px;
+  background: var(--hh-card);
+  overflow: hidden;
+  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease;
+}
+
+.hazardhawk-project .achievement-card::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  right: -70px;
+  bottom: -70px;
+  border-radius: 50%;
+  background: rgba(167, 139, 250, 0.09);
+  filter: blur(18px);
+}
+
+.hazardhawk-project .achievement-card:hover {
+  border-color: rgba(245, 158, 11, 0.3);
+  background: var(--hh-card-2);
+  transform: translateY(-6px);
+}
+
+.hazardhawk-project .achievement-number {
+  color: #7c768e;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.hazardhawk-project .achievement-card h3 {
+  margin: 20px 0 12px;
+  font-size: 1.15rem;
+  color: #ffffff;
+}
+
+.hazardhawk-project .achievement-card p {
+  margin: 0;
+  color: var(--hh-muted);
+  font-size: 0.91rem;
+  line-height: 1.75;
+}
+
+/* =========================================================
+   BOTTOM CTA & FOOTER
+   ========================================================= */
+
+.hazardhawk-project .final-cta-section {
+  max-width: 900px;
+  margin: 140px auto 0;
+  text-align: center;
+  padding: 60px 30px;
+  border: 1px solid var(--hh-border);
+  border-radius: 28px;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(245, 158, 11, 0.11),
+      transparent 70%
+    ),
+    rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(15px);
+}
+
+.hazardhawk-project .final-cta-section span {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--hh-accent);
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.hazardhawk-project .final-cta-section h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #ffffff;
+  margin: 0 0 16px;
+  letter-spacing: -0.03em;
+}
+
+.hazardhawk-project .final-cta-section p {
+  max-width: 620px;
+  margin: 0 auto 35px;
+  color: var(--hh-muted);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.hazardhawk-project .cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hazardhawk-project .back-to-top-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.hazardhawk-project .back-to-top {
+  color: var(--hh-muted);
+  text-decoration: none;
+  padding: 12px 22px;
+  border: 1px solid var(--hh-border);
+  border-radius: 999px;
+  font-size: 0.84rem;
+  transition: 0.3s ease;
+}
+
+.hazardhawk-project .back-to-top:hover {
+  color: white;
+  border-color: rgba(245, 158, 11, 0.4);
+  background: rgba(245, 158, 11, 0.08);
+  transform: translateY(-3px);
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN (TABLET & MOBILE)
+   ========================================================= */
+
+@media (max-width: 950px) {
+  .hazardhawk-project {
+    padding: 25px 5vw 80px;
+  }
+
+  .hazardhawk-project-hero {
+    margin-top: 75px;
+  }
+
+  .hazardhawk-project-content,
+  .hazardhawk-project .pillars-grid,
+  .hazardhawk-project .achievements-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hazardhawk-project .interface-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .hazardhawk-project .interface-main img {
+    height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hazardhawk-project {
+    padding: 20px 18px 70px;
+  }
+
+  .hazardhawk-project-hero {
+    margin-top: 55px;
+  }
+
+  .hazardhawk-project-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hazardhawk-project-hero > p {
+    font-size: 0.92rem;
+  }
+
+  .hazardhawk-project .project-client {
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 16px;
+  }
+
+  .hazardhawk-project .project-detail-card,
+  .hazardhawk-project .pillar-card,
+  .hazardhawk-project .achievement-card {
+    padding: 26px 20px;
+    border-radius: 18px;
+  }
+
+  .hazardhawk-project .interface-main {
+    padding: 10px;
+  }
+
+  .hazardhawk-project .interface-main img {
+    height: 300px;
+  }
+
+  .hazardhawk-project .interface-thumb-card {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .hazardhawk-project .interface-thumb-card img {
+    width: 100%;
+    height: 180px;
+  }
+
+  .hazardhawk-project .primary-source-btn,
+  .hazardhawk-project .github-project-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hazardhawk-project .final-cta-section {
+    padding: 40px 20px;
+  }
+}

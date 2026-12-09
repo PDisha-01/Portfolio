@@ -22,6 +22,7 @@ const searchItems = [
   { name: "Contact", type: "Section", link: "contact", icon: Compass, desc: "Collaborate & get in touch" },
 
   // Projects & Experience highlights
+  { name: "HazardHawk AI", type: "Project", link: "projects", icon: Sparkles, desc: "Agentic AI Construction Safety & Risk Analytics" },
   { name: "FASHNOVA", type: "Project", link: "projects", icon: Sparkles, desc: "AI Fashion Intelligence Platform" },
   { name: "TrafficOps+", type: "Project", link: "projects", icon: Code2, desc: "Smart City Traffic Management System" },
   { name: "SAKHI", type: "Project", link: "projects", icon: Code2, desc: "Women Empowerment Platform" },

@@ -18,6 +18,7 @@ import TrafficOps from "./pages/ProjectDetails/TrafficOps";
 import ZenithProject from "./pages/ProjectDetails/ZenithProject";
 import SakhiProject from "./pages/ProjectDetails/SakhiProject";
 import FashnovaProject from "./pages/ProjectDetails/FashnovaProject";
+import HazardHawkProject from "./pages/ProjectDetails/HazardHawkProject";
 import CustomCursor from "./components/CustomCursor";
 
 
@@ -111,6 +112,14 @@ function App() {
 <Route
   path="/projects/fashnova"
   element={<FashnovaProject />}
+/>
+<Route
+  path="/projects/hazardhawk-ai-construction-risk-analytics"
+  element={<HazardHawkProject />}
+/>
+<Route
+  path="/projects/hazardhawk"
+  element={<HazardHawkProject />}
 />
       </Routes>
 

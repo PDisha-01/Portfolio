@@ -3,8 +3,30 @@ import project2 from "../../assets/project2.jpeg";
 import project3 from "../../assets/project3.png";
 import project4 from "../../assets/project4.jpeg";
 import project5 from "../../assets/project5.jpeg";
+import project6 from "../../assets/project6.jpg";
 
 const projects = [
+  {
+    id: 6,
+    title: "HazardHawk AI — Construction Safety & Risk Analytics",
+    slug: "hazardhawk-ai-construction-risk-analytics",
+    category: "AGENTIC AI • COMPUTER VISION • RISK ANALYTICS",
+    filterType: "ai",
+    status: "GitHub Source",
+    tagline:
+      "An Agentic AI construction safety and risk analytics platform uniting 4 LangGraph agents, YOLO11n PPE vision (97.51% mAP@50), OSHA 1926 SHA-256 compliance auditing, and actuarial insurance modeling.",
+    tech: [
+      "Python",
+      "LangGraph",
+      "YOLO11n",
+      "OpenCV",
+      "FastAPI",
+      "React"
+    ],
+    image: project6,
+    team: "Infosys Springboard Internship",
+    github: "https://github.com/PDisha-01/Agentic-AI-for-Safety-Monitoring-with-Construction-Risk-Analytics",
+  },
   {
     id: 5,
     title: "FASHNOVA — AI Fashion Intelligence",
